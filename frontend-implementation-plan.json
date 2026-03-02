@@ -1,0 +1,87 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update product descriptions, add friendship gifting messaging, and support real product images",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "summary": "Update hero section and product sections to clearly communicate that the platform serves friends, best friends, and platonic relationships alongside couples",
+      "acceptanceCriteria": [
+        "Hero section includes a tagline or sub-text that mentions friends/best friends alongside couples",
+        "At least one product section (Gift Combos or similar) has a visible tag, badge, or introductory line referencing friendship gifting",
+        "No section header or hero copy exclusively limits the audience to 'couples' without also referencing friends",
+        "The messaging feels natural and warm, not tacked-on"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Update the hero headline and subheadline to include messaging that explicitly welcomes friendship and best-friend gifting alongside romantic relationships. Add a secondary tagline beneath the main headline that calls out 'For Couples, Friends & Best Friends' or similar warm, inclusive language. Ensure the updated copy maintains the emotional, benefit-driven tone of the existing hero while broadening the audience."
+        },
+        {
+          "path": "frontend/src/components/GiftCombosSection.tsx",
+          "operation": "modify",
+          "description": "Add a visible badge, tag, or introductory line to the Gift Combos section header or above the product cards that explicitly references friendship gifting (e.g., 'Perfect for Friends & Loved Ones', 'Celebrate Every Bond', or similar). Use SectionHeader props or add a subtle banner/tag element that feels natural within the existing design system. Ensure the messaging is warm and non-intrusive."
+        },
+        {
+          "path": "frontend/src/components/BouquetsSection.tsx",
+          "operation": "modify",
+          "description": "Review section header tagline and ensure it does not exclusively reference romantic relationships. If needed, update the tagline to be inclusive of friendship gifting (e.g., change 'For your special someone' to 'For every special someone in your life'). Keep the tone warm and emotionally resonant."
+        },
+        {
+          "path": "frontend/src/components/TShirtsSection.tsx",
+          "operation": "modify",
+          "description": "Review section header copy and ensure it welcomes friendship/best-friend gifting. If the current tagline is romance-exclusive, broaden it to include friends (e.g., 'Wearable memories for every bond'). Maintain consistency with the updated messaging in other sections."
+        },
+        {
+          "path": "frontend/src/components/CardsSection.tsx",
+          "operation": "modify",
+          "description": "Ensure section header tagline is inclusive of friendship occasions. If the current copy is limited to romantic contexts, update to reference friends and best friends (e.g., 'Heartfelt words for every relationship'). Keep the language warm and natural."
+        },
+        {
+          "path": "frontend/src/components/NamePlatesSection.tsx",
+          "operation": "modify",
+          "description": "Review and update section header tagline to ensure it is inclusive of friendship gifting. If needed, adjust the copy to welcome gifts for friends and best friends alongside romantic partners (e.g., 'Personalized art for the names you love'). Maintain the warm, emotionally engaging tone."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Add image slots to all product section cards to display real product images with a styled illustrated placeholder fallback",
+      "acceptanceCriteria": [
+        "All product cards across all sections display an image area at the top of the card",
+        "If a real image path exists for the product, it is rendered in the image area",
+        "If no image is available, a warm illustrated placeholder (matching the site aesthetic) is shown instead",
+        "Backend product types include an optional imageUrl field",
+        "Image slots are consistently sized and styled across all sections"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/GiftCombosSection.tsx",
+          "operation": "modify",
+          "description": "Add an image slot at the top of each gift combo card. Use the product's imageUrl field if present, falling back to the generated placeholder image at frontend/public/assets/generated/product-placeholder.dim_600x400.png if no imageUrl exists. The image should use object-cover styling, have rounded corners matching the card design, and be consistently sized (e.g., aspect-ratio 3/2). Ensure the image area integrates smoothly with the existing card layout and does not break skeleton loading states."
+        },
+        {
+          "path": "frontend/src/components/BouquetsSection.tsx",
+          "operation": "modify",
+          "description": "Add an image slot at the top of each bouquet card. Render the product's imageUrl if available, otherwise display the generated placeholder at frontend/public/assets/generated/product-placeholder.dim_600x400.png. Use consistent sizing (aspect-ratio 3/2), object-cover fit, and rounded corners. Ensure skeleton loading states include a placeholder shimmer for the image area."
+        },
+        {
+          "path": "frontend/src/components/TShirtsSection.tsx",
+          "operation": "modify",
+          "description": "Add an image slot at the top of each T-shirt card. Display the product's imageUrl if present, falling back to frontend/public/assets/generated/product-placeholder.dim_600x400.png. Apply consistent styling (aspect-ratio 3/2, object-cover, rounded corners) and ensure the image integrates with the card grid without disrupting skeleton states."
+        },
+        {
+          "path": "frontend/src/components/CardsSection.tsx",
+          "operation": "modify",
+          "description": "Add an image slot at the top of each card occasion card. Use the product's imageUrl if available, otherwise show the generated placeholder at frontend/public/assets/generated/product-placeholder.dim_600x400.png. Maintain consistent sizing (aspect-ratio 3/2), object-cover styling, and rounded corners. Ensure skeleton loading includes an image placeholder."
+        },
+        {
+          "path": "frontend/src/components/NamePlatesSection.tsx",
+          "operation": "modify",
+          "description": "Add an image slot at the top of each name plate card. Render the product's imageUrl if present, falling back to frontend/public/assets/generated/product-placeholder.dim_600x400.png. Use consistent sizing (aspect-ratio 3/2), object-cover, and rounded corners. Ensure the image area works with skeleton loading and does not interfere with the live name-preview widget."
+        }
+      ]
+    }
+  ]
+}

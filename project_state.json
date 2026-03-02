@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "A gifting website for couples, friends, and best friends with deep affection and homely vibes. Features include customized gifting combos, bouquets, customized t-shirts (print/names/embroidery/fabric painting), Pinterest-style letters/cards for special occasions, customized Lipan art name plates, and a homepage with warm, affectionate aesthetic. Product descriptions should be compelling and benefit-driven so customers understand why to gift each product. The site also targets friendship and best-friend gifting, not just couples.",
+  "architectural_notes": [
+    "Website targets couples/girlfriend-boyfriend gifting niche with warm, homely, affectionate visual design",
+    "Product catalog should support customization options (name input, design selection, embroidery/fabric choices)",
+    "Product descriptions should be written to clearly communicate gifting value to the customer (benefit-driven copy, not just item specs)"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Warm illustrated placeholder card image for gift products — soft rose and cream tones with subtle floral motifs, suitable for all product categories (product-placeholder.dim_600x400.png)",
+  "existing_features": [
+    {
+      "id": "feature-design-and-implement-a-visually-warm-deeply-affectionate-homepage-with-a-homely-aesthetic-use-a-palette-of-warm-rose-cream-dusty-mauve-and-soft-terracotta-tones-typography-should-feel-personal-and-romantic-mix-of-serif-and-handwritten-style-fonts-the-layout-should-evoke-warmth-and-intimacy-with-soft-gradients-subtle-floral-or-hand-drawn-decorative-elements-and-a-hero-section-with-a-heartfelt-tagline-for-couples-gifting",
+      "title": "Design and implement a visually warm, deeply affectionate homepage with a homely aesthetic. Use a palette of warm rose, cream, dusty mauve, and soft terracotta tones. Typography should feel personal and romantic (mix of serif and handwritten-style fonts). The layout should evoke warmth and intimacy, with soft gradients, subtle floral or hand-drawn decorative elements, and a hero section with a heartfelt tagline for couples gifting.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-site-wide-navigation-bar-with-links-to-all-product-service-sections-home-gift-combos-bouquets-custom-t-shirts-letters-cards-name-plates-and-a-contact-order-section",
+      "title": "Implement a site-wide navigation bar with links to all product/service sections: Home, Gift Combos, Bouquets, Custom T-Shirts, Letters & Cards, Name Plates, and a Contact/Order section.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-customized-gift-combos-section-on-the-homepage-showcasing-curated-gift-sets-for-couples-girlfriends-and-boyfriends-each-combo-card-should-display-a-name-description-and-a-customize-order-button-store-combo-product-data-name-description-tags-in-the-backend",
+      "title": "Create a 'Customized Gift Combos' section on the homepage showcasing curated gift sets for couples, girlfriends, and boyfriends. Each combo card should display a name, description, and a 'Customize & Order' button. Store combo product data (name, description, tags) in the backend.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-bouquets-section-showcasing-bouquet-options-for-gifting-each-bouquet-card-should-display-a-name-description-of-flowers-style-and-a-order-now-button-store-bouquet-product-data-in-the-backend",
+      "title": "Create a 'Bouquets' section showcasing bouquet options for gifting. Each bouquet card should display a name, description of flowers/style, and a 'Order Now' button. Store bouquet product data in the backend.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-customized-t-shirts-section-that-showcases-t-shirt-personalization-options-including-custom-print-names-embroidery-design-and-fabric-painting-display-product-cards-for-each-style-type-with-a-description-and-customization-prompt-store-t-shirt-product-types-in-the-backend",
+      "title": "Create a 'Customized T-Shirts' section that showcases t-shirt personalization options including: custom print, names, embroidery design, and fabric painting. Display product cards for each style type with a description and customization prompt. Store t-shirt product types in the backend.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-letters-cards-section-for-pinterest-style-customized-letters-and-greeting-cards-for-special-occasions-anniversaries-birthdays-valentine-s-day-etc-display-occasion-based-card-categories-with-sample-previews-and-an-order-customize-button-store-occasion-categories-in-the-backend",
+      "title": "Create a 'Letters & Cards' section for Pinterest-style customized letters and greeting cards for special occasions (anniversaries, birthdays, Valentine's Day, etc.). Display occasion-based card categories with sample previews and an order/customize button. Store occasion categories in the backend.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-lipan-art-name-plates-section-showcasing-customized-name-plates-featuring-lipan-traditional-decorative-art-style-display-sample-name-plate-designs-with-customization-options-name-input-field-as-a-preview-ui-element-and-an-order-button-store-name-plate-product-data-in-the-backend",
+      "title": "Create a 'Lipan Art Name Plates' section showcasing customized name plates featuring Lipan (traditional decorative) art style. Display sample name plate designs with customization options (name input field as a preview UI element) and an order button. Store name plate product data in the backend.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-contact-place-custom-order-section-at-the-bottom-of-the-homepage-with-a-simple-inquiry-form-fields-name-contact-number-occasion-product-interest-special-message-and-a-submit-button-store-submitted-inquiries-in-the-backend",
+      "title": "Add a 'Contact / Place Custom Order' section at the bottom of the homepage with a simple inquiry form (fields: Name, Contact Number, Occasion, Product Interest, Special Message) and a submit button. Store submitted inquiries in the backend.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-all-generated-static-images-hero-background-product-section-illustrations-decorative-accents-from-frontend-public-assets-generated-as-visual-assets-throughout-the-site",
+      "title": "Render all generated static images (hero background, product section illustrations, decorative accents) from frontend/public/assets/generated as visual assets throughout the site.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-hero-section-tagline-section-headers-and-product-card-copy-throughout-the-site-to-clearly-communicate-that-this-gifting-platform-is-not-exclusively-for-couples-it-also-serves-friends-best-friends-and-platonic-relationships-add-a-visible-sub-tagline-or-messaging-element-in-the-hero-and-at-least-one-additional-section-e-g-gift-combos-that-explicitly-calls-out-friendship-best-friend-gifting",
+      "title": "Update the hero section tagline, section headers, and product card copy throughout the site to clearly communicate that this gifting platform is not exclusively for couples — it also serves friends, best friends, and platonic relationships. Add a visible sub-tagline or messaging element in the hero and at least one additional section (e.g., Gift Combos) that explicitly calls out friendship/best-friend gifting.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-image-slots-to-all-product-section-cards-gift-combos-bouquets-t-shirts-letters-cards-name-plates-so-that-real-product-images-can-be-displayed-each-card-should-render-a-product-image-from-a-designated-path-e-g-frontend-public-assets-products-category-id-jpg-if-available-falling-back-to-a-styled-illustrated-placeholder-if-no-image-exists-the-backend-product-schema-should-optionally-store-an-imageurl-field-per-product",
+      "title": "Add image slots to all product section cards (Gift Combos, Bouquets, T-Shirts, Letters & Cards, Name Plates) so that real product images can be displayed. Each card should render a product image from a designated path (e.g., frontend/public/assets/products/<category>/<id>.jpg) if available, falling back to a styled illustrated placeholder if no image exists. The backend product schema should optionally store an imageUrl field per product.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Homepage with deep affection, homely, warm aesthetic vibes",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Customized gifting combos section for couples",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Bouquet gifting section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Customized t-shirts with print, names, embroidery design, or fabric painting",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Pinterest-style customized letters and cards for special occasions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Customized Lipan art name plates product section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Implement a backend Motoko actor to store and serve product catalog data for all categories: Gift Combos, Bouquets, T-Shirt Types, Letter/Card Occasions, and Name Plate Styles. Each product entry should store id, category, name, description, and tags.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Update all product descriptions to be compelling, benefit-driven, and clear about why to gift each item — written from the gifter's perspective",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Add messaging/branding throughout the site indicating the gifting platform is not just for couples but also for friends and best friends",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Support adding real product images for each product section (placeholder slots or image upload support)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Update all backend seed data and product descriptions for Gift Combos, Bouquets, T-Shirts, Letters & Cards, and Name Plates to be compelling, benefit-driven, and written from the gifter's perspective — clearly conveying why each product makes a meaningful gift. Descriptions should be emotionally resonant and specific about what's included.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Couples Gifting Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

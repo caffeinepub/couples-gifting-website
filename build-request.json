@@ -1,0 +1,84 @@
+{
+  "kind": "build_request",
+  "title": "Update product descriptions, add friendship gifting messaging, and support real product images",
+  "projectName": "LoveNest Gifts",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-11",
+      "text": "Update all backend seed data and product descriptions for Gift Combos, Bouquets, T-Shirts, Letters & Cards, and Name Plates to be compelling, benefit-driven, and written from the gifter's perspective — clearly conveying why each product makes a meaningful gift. Descriptions should be emotionally resonant and specific about what's included.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "I wann each product description as like reading this description by orderer he/she get clear why he/she have to gift this product"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Every product in each category (Gift Combos, Bouquets, T-Shirts, Cards, Name Plates) has a rewritten description that explains the gifting benefit",
+        "Descriptions are specific about what is included (e.g., flower types, printing method, occasions covered)",
+        "Language is warm, emotionally engaging, and written from the gifter's point of view",
+        "No generic placeholder descriptions remain in seed data"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Update the hero section tagline, section headers, and product card copy throughout the site to clearly communicate that this gifting platform is not exclusively for couples — it also serves friends, best friends, and platonic relationships. Add a visible sub-tagline or messaging element in the hero and at least one additional section (e.g., Gift Combos) that explicitly calls out friendship/best-friend gifting.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "add something which show this is not for couples only its for friendship and best friends gifting also"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section includes a tagline or sub-text that mentions friends/best friends alongside couples",
+        "At least one product section (Gift Combos or similar) has a visible tag, badge, or introductory line referencing friendship gifting",
+        "No section header or hero copy exclusively limits the audience to 'couples' without also referencing friends",
+        "The messaging feels natural and warm, not tacked-on"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Add image slots to all product section cards (Gift Combos, Bouquets, T-Shirts, Letters & Cards, Name Plates) so that real product images can be displayed. Each card should render a product image from a designated path (e.g., frontend/public/assets/products/<category>/<id>.jpg) if available, falling back to a styled illustrated placeholder if no image exists. The backend product schema should optionally store an imageUrl field per product.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "I have to add real product images"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All product cards across all sections display an image area at the top of the card",
+        "If a real image path exists for the product, it is rendered in the image area",
+        "If no image is available, a warm illustrated placeholder (matching the site aesthetic) is shown instead",
+        "Backend product types include an optional imageUrl field",
+        "Image slots are consistently sized and styled across all sections"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/hooks/ (immutable paths)",
+    "Do not modify frontend/src/components/ui/ (immutable paths)",
+    "Keep all Motoko logic within the single backend/main.mo actor",
+    "Maintain the existing warm rose/cream/mauve/terracotta design system"
+  ],
+  "nonGoals": [
+    "Implementing an admin image upload interface or file upload backend",
+    "Changing the overall site layout or navigation structure",
+    "Adding new product categories beyond the existing six",
+    "Any payment or checkout functionality"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Warm illustrated placeholder card image for gift products — soft rose and cream tones with subtle floral motifs, suitable for all product categories (product-placeholder.dim_600x400.png)"
+    ],
+    "edits": []
+  }
+}

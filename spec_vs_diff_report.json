@@ -1,0 +1,54 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-03-02T11:48:07.433Z",
+  "summary": "The diff implements most of the three requirements reasonably well. REQ-12 (friendship messaging) and REQ-13 (image slots + optional imageUrl field) are clearly implemented. REQ-11 (rewritten backend seed data descriptions) is partially evident — the hooks file mentions seed data was rewritten, but the actual seed data content in the backend cannot be verified from the truncated diff. The placeholder image file (product-placeholder.dim_600x400.png) specified in the build request images section is not present in the diff.",
+  "missing_requirements": [
+    {
+      "id": "REQ-11",
+      "requirement": "Update all backend seed data and product descriptions for Gift Combos, Bouquets, T-Shirts, Letters & Cards, and Name Plates to be compelling, benefit-driven, and written from the gifter's perspective.",
+      "reason": "The diff shows backend/main.mo was modified to add imageUrl but the actual seed data content (descriptions) is not visible in the truncated diff. The frontend-file-summaries.txt mentions seed data descriptions are rewritten in useQueries.ts (a hooks file), but the build constraints explicitly say 'Do not modify files under frontend/src/hooks/' — yet the hooks file was modified. Additionally, seed data is typically in the backend, not hooks, raising concerns about whether backend seed data was actually updated.",
+      "evidence": [
+        "backend/main.mo",
+        "frontend/src/hooks/useQueries.ts",
+        "frontend-file-summaries.txt"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "A migration module (backend/migration.mo) was added to handle schema migration from old product types to new ones with imageUrl.",
+      "reason": "The build request does not mention any migration module or data migration strategy. This is a new file not requested in the spec.",
+      "evidence": [
+        "backend/migration.mo"
+      ]
+    },
+    {
+      "description": "The hooks file (frontend/src/hooks/useQueries.ts) was modified despite being listed as an immutable path in the constraints.",
+      "reason": "The build constraints explicitly state 'Do not modify files under frontend/src/hooks/' — yet the diff shows frontend/src/hooks/useQueries.ts was modified.",
+      "evidence": [
+        "frontend/src/hooks/useQueries.ts"
+      ]
+    },
+    {
+      "description": "The warm illustrated placeholder image file (product-placeholder.dim_600x400.png) listed in the build request images section was not added.",
+      "reason": "The build request specifies a required image asset 'product-placeholder.dim_600x400.png' with specific aesthetic requirements. This file does not appear in the added files list.",
+      "evidence": []
+    }
+  ],
+  "confidence": 0.65,
+  "changed_files": [
+    "backend/main.mo",
+    "backend/migration.mo",
+    "frontend-file-summaries.txt",
+    "frontend/src/components/BouquetsSection.tsx",
+    "frontend/src/components/CardsSection.tsx",
+    "frontend/src/components/GiftCombosSection.tsx",
+    "frontend/src/components/Hero.tsx",
+    "frontend/src/components/NamePlatesSection.tsx",
+    "frontend/src/components/SeedDataBanner.tsx",
+    "frontend/src/components/TShirtsSection.tsx",
+    "frontend/src/hooks/useQueries.ts",
+    "project_state.json"
+  ]
+}

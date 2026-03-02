@@ -1,0 +1,52 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-hero-section-tagline-section-headers-and-product-card-copy-throughout-the-site-to-clearly-communicate-that-this-gifting-platform-is-not-exclusively-for-couples-it-also-serves-friends-best-friends-and-platonic-relationships-add-a-visible-sub-tagline-or-messaging-element-in-the-hero-and-at-least-one-additional-section-e-g-gift-combos-that-explicitly-calls-out-friendship-best-friend-gifting",
+      "featureTitle": "Update the hero section tagline, section headers, and product card copy throughout the site to clearly communicate that this gifting platform is not exclusively for couples — it also serves friends, best friends, and platonic relationships. Add a visible sub-tagline or messaging element in the hero and at least one additional section (e.g., Gift Combos) that explicitly calls out friendship/best-friend gifting.",
+      "files": [
+        "frontend/src/components/BouquetsSection.tsx",
+        "frontend/src/components/CardsSection.tsx",
+        "frontend/src/components/GiftCombosSection.tsx",
+        "frontend/src/components/Hero.tsx",
+        "frontend/src/components/NamePlatesSection.tsx",
+        "frontend/src/components/TShirtsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "blob-storage@4.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-image-slots-to-all-product-section-cards-gift-combos-bouquets-t-shirts-letters-cards-name-plates-so-that-real-product-images-can-be-displayed-each-card-should-render-a-product-image-from-a-designated-path-e-g-frontend-public-assets-products-category-id-jpg-if-available-falling-back-to-a-styled-illustrated-placeholder-if-no-image-exists-the-backend-product-schema-should-optionally-store-an-imageurl-field-per-product",
+      "featureTitle": "Add image slots to all product section cards (Gift Combos, Bouquets, T-Shirts, Letters & Cards, Name Plates) so that real product images can be displayed. Each card should render a product image from a designated path (e.g., frontend/public/assets/products/<category>/<id>.jpg) if available, falling back to a styled illustrated placeholder if no image exists. The backend product schema should optionally store an imageUrl field per product.",
+      "files": [
+        "frontend/src/components/BouquetsSection.tsx",
+        "frontend/src/components/CardsSection.tsx",
+        "frontend/src/components/GiftCombosSection.tsx",
+        "frontend/src/components/NamePlatesSection.tsx",
+        "frontend/src/components/TShirtsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "blob-storage@4.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

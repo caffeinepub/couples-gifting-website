@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:wght@300;400;700&family=Dancing+Script:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* Warm Rose Palette */
+    --background: 0.98 0.008 60;
+    --foreground: 0.22 0.04 30;
+
+    --card: 0.99 0.005 55;
+    --card-foreground: 0.22 0.04 30;
+
+    --popover: 0.99 0.005 55;
+    --popover-foreground: 0.22 0.04 30;
+
+    /* Deep Rose Primary */
+    --primary: 0.52 0.18 15;
+    --primary-foreground: 0.98 0.005 55;
+
+    /* Dusty Mauve Secondary */
+    --secondary: 0.92 0.025 340;
+    --secondary-foreground: 0.35 0.08 20;
+
+    /* Soft Cream Muted */
+    --muted: 0.95 0.015 60;
+    --muted-foreground: 0.52 0.04 30;
+
+    /* Warm Terracotta Accent */
+    --accent: 0.88 0.04 50;
+    --accent-foreground: 0.28 0.07 25;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    --border: 0.88 0.025 40;
+    --input: 0.90 0.02 45;
+    --ring: 0.52 0.18 15;
+
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+
+    --sidebar: 0.97 0.01 55;
+    --sidebar-foreground: 0.22 0.04 30;
+    --sidebar-primary: 0.52 0.18 15;
+    --sidebar-primary-foreground: 0.98 0.005 55;
+    --sidebar-accent: 0.92 0.025 340;
+    --sidebar-accent-foreground: 0.35 0.08 20;
+    --sidebar-border: 0.88 0.025 40;
+    --sidebar-ring: 0.52 0.18 15;
+
+    /* Custom brand tokens */
+    --warm-rose: 0.62 0.16 12;
+    --deep-rose: 0.45 0.20 15;
+    --blush: 0.88 0.06 10;
+    --cream: 0.97 0.015 75;
+    --dusty-mauve: 0.72 0.08 340;
+    --terracotta: 0.60 0.14 35;
+    --gold: 0.72 0.12 75;
+  }
+
+  .dark {
+    --background: 0.14 0.03 25;
+    --foreground: 0.95 0.01 55;
+    --card: 0.18 0.03 25;
+    --card-foreground: 0.95 0.01 55;
+    --popover: 0.20 0.03 25;
+    --popover-foreground: 0.95 0.01 55;
+    --primary: 0.72 0.14 12;
+    --primary-foreground: 0.14 0.03 25;
+    --secondary: 0.25 0.04 340;
+    --secondary-foreground: 0.90 0.02 55;
+    --muted: 0.22 0.03 30;
+    --muted-foreground: 0.65 0.04 40;
+    --accent: 0.28 0.05 35;
+    --accent-foreground: 0.90 0.02 55;
+    --destructive: 0.704 0.191 22.216;
+    --destructive-foreground: 0.205 0 0;
+    --border: 1 0 0 / 10%;
+    --input: 1 0 0 / 15%;
+    --ring: 0.72 0.14 12;
+    --sidebar: 0.18 0.03 25;
+    --sidebar-foreground: 0.95 0.01 55;
+    --sidebar-primary: 0.72 0.14 12;
+    --sidebar-primary-foreground: 0.14 0.03 25;
+    --sidebar-accent: 0.25 0.04 340;
+    --sidebar-accent-foreground: 0.90 0.02 55;
+    --sidebar-border: 1 0 0 / 10%;
+    --sidebar-ring: 0.72 0.14 12;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Lato', system-ui, sans-serif;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  .font-script {
+    font-family: 'Dancing Script', cursive;
+  }
+
+  .font-body {
+    font-family: 'Lato', system-ui, sans-serif;
+  }
+
+  .section-heading {
+    @apply font-display text-3xl md:text-4xl font-semibold text-foreground;
+  }
+
+  .section-subheading {
+    font-family: 'Dancing Script', cursive;
+    @apply text-xl md:text-2xl;
+    color: oklch(var(--warm-rose));
+  }
+
+  .warm-card {
+    @apply bg-card rounded-2xl overflow-hidden transition-all duration-300;
+    box-shadow: 0 4px 20px -2px rgba(180, 80, 60, 0.12), 0 2px 8px -2px rgba(180, 80, 60, 0.08);
+    border: 1px solid oklch(var(--border) / 0.6);
+  }
+
+  .warm-card:hover {
+    box-shadow: 0 12px 40px -4px rgba(180, 80, 60, 0.18), 0 4px 16px -4px rgba(180, 80, 60, 0.12);
+    transform: translateY(-4px);
+  }
+
+  .btn-rose {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-2.5 text-sm font-semibold transition-all duration-200;
+    background-color: oklch(var(--warm-rose));
+    color: oklch(var(--cream));
+  }
+
+  .btn-rose:hover {
+    background-color: oklch(var(--deep-rose));
+    transform: translateY(-1px);
+  }
+
+  .btn-rose:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+  }
+
+  .btn-outline-rose {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-2.5 text-sm font-semibold transition-all duration-200;
+    border: 2px solid oklch(var(--warm-rose));
+    color: oklch(var(--warm-rose));
+    background-color: transparent;
+  }
+
+  .btn-outline-rose:hover {
+    background-color: oklch(var(--warm-rose));
+    color: oklch(var(--cream));
+  }
+
+  .divider-floral {
+    @apply flex items-center gap-4 my-8;
+  }
+
+  .divider-floral::before,
+  .divider-floral::after {
+    content: '';
+    @apply flex-1 h-px;
+    background: linear-gradient(to right, transparent, oklch(var(--dusty-mauve) / 0.4), transparent);
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-03-02T11:48:07.437Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 3,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-11",
+        "summary": "Update all backend seed data and product descriptions for Gift Combos, Bouquets, T-Shirts, Letters & Cards, and Name Plates to be compelling, benefit-driven, and written from the gifter's perspective — clearly conveying why each product makes a meaningful gift. Descriptions should be emotionally resonant and specific about what's included.",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Update the hero section tagline, section headers, and product card copy throughout the site to clearly communicate that this gifting platform is not exclusively for couples — it also serves friends, best friends, and platonic relationships. Add a visible sub-tagline or messaging element in the hero and at least one additional section (e.g., Gift Combos) that explicitly calls out friendship/best-friend gifting.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Hero.tsx",
+          "frontend/src/components/GiftCombosSection.tsx",
+          "frontend/src/components/BouquetsSection.tsx",
+          "frontend/src/components/TShirtsSection.tsx",
+          "frontend/src/components/CardsSection.tsx",
+          "frontend/src/components/NamePlatesSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Hero.tsx",
+          "frontend/src/components/GiftCombosSection.tsx",
+          "frontend/src/components/BouquetsSection.tsx",
+          "frontend/src/components/TShirtsSection.tsx",
+          "frontend/src/components/CardsSection.tsx",
+          "frontend/src/components/NamePlatesSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-13",
+        "summary": "Add image slots to all product section cards (Gift Combos, Bouquets, T-Shirts, Letters & Cards, Name Plates) so that real product images can be displayed. Each card should render a product image from a designated path (e.g., frontend/public/assets/products/<category>/<id>.jpg) if available, falling back to a styled illustrated placeholder if no image exists. The backend product schema should optionally store an imageUrl field per product.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/GiftCombosSection.tsx",
+          "frontend/src/components/BouquetsSection.tsx",
+          "frontend/src/components/TShirtsSection.tsx",
+          "frontend/src/components/CardsSection.tsx",
+          "frontend/src/components/NamePlatesSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/GiftCombosSection.tsx",
+          "frontend/src/components/BouquetsSection.tsx",
+          "frontend/src/components/TShirtsSection.tsx",
+          "frontend/src/components/CardsSection.tsx",
+          "frontend/src/components/NamePlatesSection.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/blob-storage/Mixin.mo",
+    "backend/blob-storage/Storage.mo",
+    "backend/main.mo",
+    "backend/migration.mo",
+    "build-request.json",
+    "build-template/README.md",
+    "caffeine.lock.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/public/assets/generated/product-placeholder.dim_600x400.png",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/BouquetsSection.tsx",
+    "frontend/src/components/CardsSection.tsx",
+    "frontend/src/components/GiftCombosSection.tsx",
+    "frontend/src/components/Hero.tsx",
+    "frontend/src/components/NamePlatesSection.tsx",
+    "frontend/src/components/SeedDataBanner.tsx",
+    "frontend/src/components/TShirtsSection.tsx",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useQueries.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}
